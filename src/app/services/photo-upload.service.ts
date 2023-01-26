@@ -10,7 +10,7 @@ export class PhotoUploadService {
     constructor(private http: HttpClient){
     }
 
-    checkPhotoType(formData: any) {
+    checkPhotoType(formData: any): Observable<any> {
         return this.http.post('http://localhost:5002/type-check', formData)
 
     }
