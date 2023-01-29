@@ -11,7 +11,6 @@ import { PhotoUploadService } from '../../services/photo-upload.service';
 export class HomeComponent implements OnInit, OnDestroy {
     photoForm!: FormGroup ;
     private destroyer$ = new ReplaySubject<void>(1)
-    @ViewChild('uploader', { read: ElementRef }) uploader!: ElementRef;
     constructor(private photoUploadService: PhotoUploadService, 
         private fb: FormBuilder,
         ){}
