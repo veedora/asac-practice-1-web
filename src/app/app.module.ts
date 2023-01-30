@@ -8,10 +8,11 @@ import { FormsModule } from '@angular/forms';
 import { HomeComponent } from './public/home/home.component';
 import { HttpClientModule } from '@angular/common/http';
 
+
 @NgModule({
   declarations: [
     AppComponent,
-    HomeComponent
+    HomeComponent,
   ],
   imports: [
     BrowserModule,
